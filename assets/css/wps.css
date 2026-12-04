@@ -1,0 +1,223 @@
+/* Workshop on Planetary Systems / GODS — 2027.
+   English-only event microsite inspired by the one-page section structure of AstroBioN.
+   Uses the existing GODS typography, color palette and shared header/footer. */
+.wps-body{background:#f9f8f4}
+.wps-body [id]{scroll-margin-top:175px}
+.wps-body .wps-kicker{display:inline-block;font:700 10px/1.4 var(--display);letter-spacing:.21em;text-transform:uppercase;color:#a16a4d}
+.wps-body .wps-card-overline{font:700 10px/1.5 var(--display);letter-spacing:.17em;text-transform:uppercase;color:#74818b}
+.wps-body h2,.wps-body h3{font-family:var(--display)}
+.wps-body h2{font-size:clamp(2.75rem,5.2vw,5.7rem);line-height:1.11;letter-spacing:-.059em;margin:23px 0 0;font-weight:700}
+.wps-body h2 em{font-style:normal;color:#bd875e}
+.wps-body p{line-height:1.82}
+.wps-section{padding:clamp(82px,8.6vw,140px) 0}
+.wps-section-heading{margin-bottom:58px}
+.wps-split-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.wps-split-heading p{max-width:325px;color:#5e6a71;margin:0 0 5px;font-size:16px}
+/* Cinematic, legible event hero */
+.wps-hero{position:relative;background:#071829;color:#fff;min-height:clamp(710px,calc(100vh - 94px),900px);display:flex;isolation:isolate;overflow:hidden}
+.wps-hero-image{position:absolute;inset:0;background:linear-gradient(90deg,#051320 4%,rgba(4,19,32,.95) 34%,rgba(4,19,32,.63) 73%,rgba(4,19,32,.35)),url('../images/hero-orbits.webp') center 42%/cover no-repeat;z-index:-2}
+.wps-hero:before{content:'';position:absolute;inset:-20% -30% auto auto;width:min(62vw,750px);height:min(62vw,750px);border-radius:50%;border:1px solid #fffffe24;box-shadow:0 0 0 105px #ffffff07,0 0 0 235px #ffffff05;pointer-events:none;z-index:-1}
+.wps-hero:after{content:'';position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(0deg,#061521d9,transparent);pointer-events:none;z-index:-1}
+.wps-hero-content{display:flex;flex-direction:column;width:100%;min-height:inherit;justify-content:space-between;padding-top:45px;padding-bottom:0}
+.wps-eyebrow{display:flex;align-items:center;gap:11px;font:700 10px/1.5 var(--display);letter-spacing:.18em;color:#dbe0e3}
+.wps-dot{display:block;width:7px;height:7px;background:#c5a47a;border-radius:100%}
+.wps-hero-edition{margin-left:auto;color:#d9b990;border:1px solid #c5a57a7c;padding:8px 14px;font-size:9px}
+.wps-hero-main{padding:76px 0 86px;position:relative}
+.wps-identity{display:flex;align-items:center;gap:15px;color:#c7ced2;font:700 10px/1.4 var(--display);letter-spacing:.17em}
+.wps-index{color:#dcc19c}
+.wps-rule{height:1px;width:42px;background:#b6a58b}
+.wps-hero h1{font:700 clamp(3.9rem,7.15vw,8rem)/1.03 var(--display);letter-spacing:-.07em;max-width:1100px;margin:25px 0 22px}
+.wps-hero h1 em{font-style:normal;color:#dcc4a4}
+.wps-hero-description{max-width:600px;color:#dae1e6;font-size:clamp(17px,1.65vw,22px);line-height:1.65;margin:0 0 35px}
+.wps-hero-actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap}
+.wps-primary-button,.wps-secondary-button{min-height:56px;padding:15px 24px;display:inline-flex;align-items:center;justify-content:space-between;gap:24px;font:700 11px/1.4 var(--display);letter-spacing:.07em;text-transform:uppercase;transition:transform .2s,background .2s}
+.wps-primary-button{background:#dbc8ac;color:#071727}.wps-primary-button:hover{background:#f1dec1;transform:translateY(-2px)}
+.wps-secondary-button{color:#fff;border:1px solid #ffffff9e}.wps-secondary-button:hover{background:#ffffff1c}
+.wps-hero-bottom{border-top:1px solid #ffffff48;padding:21px 0 26px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.wps-hero-bottom>div{display:flex;flex-direction:column;gap:6px}
+.wps-bottom-label{color:#c1a98b;font:700 10px var(--display);letter-spacing:.17em}
+.wps-hero-bottom strong{font:600 clamp(13px,1.35vw,17px)/1.4 var(--display);color:#f1f3ef}
+/* Workshop internal navigation */
+.wps-section-nav{position:sticky;top:94px;background:#eeeae2;border-bottom:1px solid #ddd8ce;z-index:21}
+.wps-section-nav-inner{display:flex;align-items:center;gap:28px;min-height:66px}
+.wps-section-nav-title{color:#14334b;white-space:nowrap;font:800 13px var(--display);letter-spacing:-.04em}
+.wps-section-nav-title b{color:#a56a49}
+.wps-anchor-links{display:flex;align-items:center;justify-content:space-between;flex:1;gap:22px;white-space:nowrap;overflow-x:auto;scrollbar-width:thin}
+.wps-anchor-links a{font:700 11px var(--display);letter-spacing:.015em;color:#445561;white-space:nowrap;padding:24px 0;transition:color .15s}
+.wps-anchor-links a:hover,.wps-anchor-links a:focus-visible{color:#9b654a}
+/* About */
+.wps-about{background:#f9f8f4}
+.wps-about-heading h2{max-width:1050px}
+.wps-about-grid{display:grid;grid-template-columns:1.25fr .7fr;gap:clamp(55px,9vw,155px);align-items:start}
+.wps-about-intro{max-width:770px;font-size:18px;color:#4f606c}
+.wps-about-intro p{margin:0 0 21px}
+.wps-about-intro strong{color:#142a3c;font-weight:700}
+.wps-about-intro a{color:#a46a4d;text-decoration:underline;text-underline-offset:3px}
+.wps-details{background:#eae9e3;padding:34px 35px 15px;border-top:3px solid #b39069}
+.wps-detail-row{border-top:1px solid #cfd3d1;padding:17px 0 19px;display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:baseline}
+.wps-detail-row:first-of-type{margin-top:23px}
+.wps-detail-row span{font:700 9px var(--display);color:#8b7c72;letter-spacing:.12em}
+.wps-detail-row strong{font:700 13px/1.45 var(--display)}
+/* Research themes, using original imagery already bundled with GODS */
+.wps-themes{background:#e6e9e9;padding:74px 0 106px}
+.wps-themes-top{display:flex;justify-content:space-between;gap:30px;align-items:center;margin-bottom:25px}
+.wps-themes-top p{margin:0;font-size:14px;color:#596b73}
+.wps-theme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.wps-theme-card{min-height:320px;position:relative;background:#0c263d;display:flex;flex-direction:column;justify-content:space-between;color:#fff;padding:30px;isolation:isolate;overflow:hidden}
+.wps-theme-card:before{content:'';position:absolute;inset:0;z-index:-2;transition:transform .5s}
+.wps-theme-card:hover:before{transform:scale(1.045)}
+.wps-theme-one:before{background:url('../images/formation.webp') center/cover}
+.wps-theme-two:before{background:url('../images/rings.webp') center/cover}
+.wps-theme-three:before{background:url('../images/dynamics.webp') center/cover}
+.wps-theme-card:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0718279c,#07182730 33%,#071827e8)}
+.wps-theme-card>span{font:700 10px var(--display);letter-spacing:.13em;color:#e5d6c2}
+.wps-theme-card h3{font:700 clamp(24px,2.6vw,37px)/1.15 var(--display);letter-spacing:-.04em;margin:0}
+/* Invited speakers */
+.wps-speakers{background:#fff}
+.wps-announcement{min-height:350px;background:#112b43;display:grid;grid-template-columns:1fr 1.3fr;position:relative;overflow:hidden;color:#f7f5ed}
+.wps-announcement-decoration{position:relative;min-height:350px;overflow:hidden}
+.wps-announcement-decoration span{position:absolute;aspect-ratio:1;border:1px solid #d9dedc2c;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
+.wps-announcement-decoration span:nth-child(1){width:185px}.wps-announcement-decoration span:nth-child(2){width:325px}.wps-announcement-decoration span:nth-child(3){width:485px}
+.wps-announcement-decoration i{position:absolute;left:55%;top:30%;display:block;background:#d7c6aa;width:14px;height:14px;border-radius:50%;box-shadow:0 0 35px #efe3d4b8}
+.wps-announcement-content{padding:70px clamp(30px,6vw,100px) 65px 20px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.wps-announcement-content .wps-card-overline{color:#c3b49d}
+.wps-announcement h3{font:700 clamp(2.6rem,4.2vw,4.8rem)/1.1 var(--display);letter-spacing:-.055em;margin:20px 0}
+.wps-announcement p{max-width:440px;color:#cfd8dd;margin:0;font-size:16px}
+/* Program */
+.wps-program{background:#f2f0e9}
+.wps-program-head{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #bbc4c3;padding:0 0 13px;color:#657783;font:700 10px var(--display);letter-spacing:.13em}
+.wps-program-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.wps-day{padding:28px 17px 26px 20px;border-right:1px solid #c7d0d0;border-bottom:1px solid #c7d0d0}
+.wps-day:first-child{border-left:1px solid #c7d0d0}
+.wps-day-name{display:block;font:700 10px var(--display);letter-spacing:.11em;color:#8e6c58}
+.wps-day strong{display:block;font:700 clamp(3.4rem,6vw,6.5rem)/1.15 var(--display);letter-spacing:-.07em;color:#173349;margin-top:20px}
+.wps-day-month{display:block;font:700 10px var(--display);letter-spacing:.19em;color:#6d7c82}
+.wps-day p{border-top:1px solid #cbd0cf;padding-top:20px;color:#6c7981;font-size:13px;line-height:1.55;margin:35px 0 0;max-width:130px}
+.wps-program-note{font-size:14px;color:#5d6972;display:flex;gap:12px;align-items:center;margin:24px 0 0}
+.wps-program-note span{font-size:20px;color:#a87555}
+/* Organization */
+.wps-committee{background:#fff}
+.wps-committee-layout{display:grid;grid-template-columns:1fr 1fr;gap:9vw}
+.wps-committee-content>p{font-size:17px;color:#566774;margin:3px 0 24px;max-width:500px}
+.wps-organizer-card{background:#e9edea;padding:34px 38px 37px;border-left:3px solid #b58a62}
+.wps-organizer-card h3{font:700 clamp(24px,2.5vw,34px)/1.25 var(--display);letter-spacing:-.04em;margin:22px 0 8px}
+.wps-organizer-card>span:not(.wps-card-overline){font-size:14px;color:#5e6c74}
+.wps-organizer-card a{display:inline-flex;gap:18px;border-bottom:1px solid #263c48;font:700 11px var(--display);letter-spacing:.09em;text-transform:uppercase;padding-bottom:9px;margin-top:28px}
+.wps-committee-content .wps-subtle-note{font-size:13px;margin-top:19px}
+/* Venue */
+.wps-venue{background:#e6eae9}
+.wps-venue-grid{display:grid;grid-template-columns:1.05fr .9fr;min-height:430px}
+.wps-venue-photo{position:relative;min-height:430px;background:#163149;overflow:hidden}
+.wps-venue-photo:after{content:'';position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#071621a8)}
+.wps-venue-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.wps-venue-photo>span{position:absolute;bottom:21px;left:26px;color:#fff;font:700 10px var(--display);letter-spacing:.12em;z-index:2}
+.wps-venue-information{padding:50px clamp(32px,5vw,75px);background:#102a40;color:#fff;display:flex;flex-direction:column;align-items:flex-start}
+.wps-venue-information>.wps-card-overline{color:#cdb493}
+.wps-venue-information h3{font:700 clamp(2.5rem,3.7vw,4.7rem)/1.1 var(--display);letter-spacing:-.055em;margin:25px 0 14px}
+.wps-venue-information p{font-size:16px;line-height:1.75;margin:0 0 20px;color:#d9e0e5}
+.wps-venue-information .wps-venue-note{font-size:13px;color:#bcc8ce}
+.wps-text-link{font:700 11px var(--display);letter-spacing:.08em;text-transform:uppercase;display:inline-flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid #d4e2e2;padding-bottom:10px;margin-top:auto}
+/* Registration */
+.wps-registration{background:#faf9f5}
+.wps-registration-layout{display:grid;grid-template-columns:1fr .8fr;gap:9vw;align-items:center}
+.wps-registration-layout>div>p{font-size:18px;max-width:455px;color:#586975;margin:27px 0 0}
+.wps-registration-card{background:#e9eee9;padding:43px 43px 35px;border-top:4px solid #b58f70}
+.wps-status{display:flex;align-items:center;gap:12px;font:700 clamp(22px,2.8vw,33px)/1.3 var(--display);letter-spacing:-.04em;margin:28px 0 13px;color:#18384d}
+.wps-status-dot{height:10px;width:10px;border-radius:50%;background:#ab784c}
+.wps-registration-card p{font-size:15px;line-height:1.75;color:#566975;margin:0 0 25px}
+.wps-registration-foot{border-top:1px solid #c4d0d1;padding-top:16px;font:700 10px/1.5 var(--display);letter-spacing:.1em;text-transform:uppercase;color:#647581}
+/* Travel and lodging */
+.wps-travel{background:#eaeeed}
+.wps-travel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.wps-travel-card{background:#fff;padding:32px 32px 45px;border-top:2px solid #bac6c6;min-height:320px}
+.wps-travel-num{font:700 11px var(--display);color:#b1876c;letter-spacing:.12em}
+.wps-travel-card h3{font:700 clamp(22px,2.3vw,30px)/1.2 var(--display);letter-spacing:-.035em;margin:50px 0 14px}
+.wps-travel-card p{font-size:15px;color:#627078;line-height:1.75;margin:0}
+/* Closing note */
+.wps-closing{padding:90px 0 100px;background:#0e2940;color:#fff}
+.wps-closing-inner{display:flex;justify-content:space-between;align-items:end;gap:30px}
+.wps-closing .wps-kicker{color:#d5b995}
+.wps-closing h2{margin:20px 0 0}
+.wps-closing h2 em{color:#d6c1a3}
+.wps-back-to-top{font:700 11px var(--display);letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid #b8c5ce;display:inline-flex;gap:24px;padding:0 0 9px;white-space:nowrap}
+@media (max-width:1200px){
+ .wps-anchor-links{gap:18px}
+ .wps-anchor-links a{font-size:10px}
+ .wps-theme-card{min-height:280px;padding:23px}
+}
+@media (max-width:960px){
+ .wps-section-nav{top:80px}
+ .wps-section-nav-inner{gap:18px}
+ .wps-about-grid{gap:40px;grid-template-columns:1fr .85fr}
+ .wps-committee-layout{gap:40px}
+ .wps-venue-information{padding:35px}
+ .wps-hero{min-height:720px}
+}
+@media (max-width:700px){
+ .wps-body [id]{scroll-margin-top:139px}
+ .wps-section{padding:75px 0}
+ .wps-body h2{font-size:clamp(2.65rem,9.8vw,4.5rem)}
+ .wps-section-heading{margin-bottom:35px}
+ .wps-split-heading{display:block}
+ .wps-split-heading p{margin:23px 0 0;max-width:490px}
+ .wps-hero{min-height:760px}
+ .wps-hero-image{background-position:63% center}
+ .wps-hero-content{padding-top:27px}
+ .wps-hero-edition{font-size:8px;padding:7px 9px}
+ .wps-eyebrow{font-size:8px;letter-spacing:.11em}
+ .wps-hero-main{padding:75px 0 67px}
+ .wps-hero h1{font-size:clamp(3.3rem,11.5vw,5.3rem);margin:23px 0 21px}
+ .wps-hero-description{font-size:17px;max-width:390px}
+ .wps-identity{font-size:9px}
+ .wps-hero-bottom{grid-template-columns:1fr 1fr;row-gap:16px}
+ .wps-hero-bottom>div:nth-child(3){grid-column:1/-1}
+ .wps-bottom-label{font-size:8px}
+ .wps-hero-bottom strong{font-size:12px}
+ .wps-section-nav-inner{padding-right:0}
+ .wps-section-nav-title{font-size:12px}
+ .wps-anchor-links{gap:19px}
+ .wps-anchor-links a{padding:19px 0}
+ .wps-section-nav-inner{min-height:54px}
+ .wps-about-grid{grid-template-columns:1fr;gap:25px}
+ .wps-about-intro{font-size:16px}
+ .wps-details{padding:25px 27px 8px}
+ .wps-themes{padding:63px 0}
+ .wps-themes-top{display:block}
+ .wps-themes-top p{margin-top:13px}
+ .wps-theme-grid{grid-template-columns:1fr;gap:11px}
+ .wps-theme-card{min-height:235px}
+ .wps-theme-card h3{font-size:29px}
+ .wps-announcement{grid-template-columns:1fr;min-height:390px}
+ .wps-announcement-decoration{position:absolute;inset:0;min-height:390px;opacity:.7}
+ .wps-announcement-decoration span{left:77%;top:40%}
+ .wps-announcement-content{padding:80px 30px;position:relative;z-index:1}
+ .wps-announcement h3{font-size:clamp(2.8rem,8vw,4rem)}
+ .wps-program-head{font-size:8px}
+ .wps-program-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .wps-day{border-left:0}
+ .wps-day:nth-child(odd){border-left:1px solid #c7d0d0}
+ .wps-day strong{font-size:65px}
+ .wps-day p{margin-top:20px}
+ .wps-committee-layout{grid-template-columns:1fr;gap:0}
+ .wps-committee-layout .wps-section-heading{margin-bottom:22px}
+ .wps-venue-grid{grid-template-columns:1fr}
+ .wps-venue-photo{min-height:280px}
+ .wps-venue-information{padding:40px 30px}
+ .wps-registration-layout{grid-template-columns:1fr;gap:35px}
+ .wps-registration-card{padding:30px 26px}
+ .wps-travel-grid{grid-template-columns:1fr}
+ .wps-travel-card{min-height:auto;padding:25px 27px 32px}
+ .wps-travel-card h3{margin:25px 0 10px}
+ .wps-closing{padding:73px 0}
+ .wps-closing-inner{display:block}
+ .wps-back-to-top{margin-top:33px}
+}
+@media (max-width:410px){
+ .wps-hero{min-height:760px}
+ .wps-hero h1{font-size:3.25rem}
+ .wps-hero-actions a{padding:13px 15px;font-size:9px;min-height:50px;gap:12px}
+ .wps-hero-main{padding:60px 0}
+ .wps-hero-bottom{gap:12px}
+ .wps-section-nav-inner{gap:15px}
+ .wps-day{padding:20px 14px}
+}

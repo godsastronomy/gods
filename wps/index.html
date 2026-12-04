@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a2f">
+  <meta name="description" content="Workshop on Planetary Systems (WPS 2027), May 24–28, 2027, at Observatório Nacional, Rio de Janeiro, Brazil.">
+
+  <title>Workshop on Planetary Systems</title>
+  <link rel="canonical" href="https://astrogods.org/wps/">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/wps.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WPS 2027 — Workshop on Planetary Systems">
+  <meta property="og:description" content="24–28 May 2027 · Observatório Nacional · Rio de Janeiro, Brazil.">
+  <meta property="og:image" content="https://astrogods.org/assets/images/hero-orbits.webp">
+  <meta property="og:url" content="https://astrogods.org/wps/">
+
+  <script defer src="../assets/js/content.js"></script>
+  <script defer src="../assets/js/layout.js"></script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Workshop on Planetary Systems (WPS 2027)",
+      "startDate": "2027-05-24",
+      "endDate": "2027-05-28",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": {
+        "@type": "Place",
+        "name": "Observatório Nacional",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua General José Cristino, 77",
+          "addressLocality": "Rio de Janeiro",
+          "addressRegion": "RJ",
+          "postalCode": "20921-400",
+          "addressCountry": "BR"
+        }
+      }
+    }
+  </script>
+
+  <!--
+    Os ajustes visuais estão aqui para que a atualização exija apenas
+    a substituição de wps/index.html; não é necessário editar wps.css.
+  -->
+  <style>
+    body.wps-body .wps-section {
+      padding: clamp(60px, 6vw, 94px) 0;
+    }
+
+    body.wps-body h2 {
+      font-size: clamp(2rem, 3.5vw, 3.45rem);
+      line-height: 1.13;
+      letter-spacing: -.04em;
+      margin: 0 0 27px;
+    }
+
+    body.wps-body h2 em {
+      font-style: normal;
+    }
+
+    body.wps-body p {
+      line-height: 1.75;
+    }
+
+    .wps-hero {
+      min-height: clamp(530px, 74vh, 700px);
+    }
+
+    .wps-hero-main {
+      padding: 62px 0 70px;
+    }
+
+    body.wps-body .wps-hero h1 {
+      max-width: 860px;
+      font-size: clamp(2.9rem, 5.1vw, 5.8rem);
+      letter-spacing: -.055em;
+      line-height: 1.08;
+      margin: 23px 0 30px;
+    }
+
+    .wps-section-heading {
+      margin-bottom: 28px;
+    }
+
+    .wps-body .wps-section-nav {
+      top: 94px;
+    }
+
+    .wps-introduction {
+      max-width: 900px;
+      color: #4c5d68;
+      font-size: 17px;
+    }
+
+    .wps-topic-grid,
+    .wps-speaker-grid,
+    .wps-committee-grid,
+    .wps-registration-grid,
+    .wps-accommodation-grid,
+    .wps-food-grid,
+    .wps-bus-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .wps-topic-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 33px;
+    }
+
+    .wps-topic-grid > div {
+      padding: 22px 24px;
+      background: #e9edea;
+      border-left: 3px solid #b58a62;
+      font-weight: 650;
+      color: #203c50;
+    }
+
+    .wps-speaker-grid,
+    .wps-committee-grid,
+    .wps-registration-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .wps-speaker-card,
+    .wps-committee-card,
+    .wps-registration-item,
+    .wps-hotel-card,
+    .wps-food-item,
+    .wps-bus-card {
+      background: #fff;
+      border: 1px solid #dce2e0;
+    }
+
+    .wps-speaker-card {
+      display: grid;
+      grid-template-columns: minmax(135px, 37%) 1fr;
+      min-height: 242px;
+      overflow: hidden;
+    }
+
+    .wps-speaker-photo {
+      background: #d8e0e0;
+      color: #546875;
+      min-height: 242px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .wps-speaker-photo img {
+      width: 100%;
+      height: 100%;
+      min-height: 242px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .wps-speaker-info {
+      padding: 27px 25px;
+    }
+
+    .wps-speaker-info h3 {
+      font-size: clamp(20px, 2.1vw, 27px);
+      line-height: 1.2;
+      margin: 0 0 10px;
+    }
+
+    .wps-affiliation {
+      color: #65747d;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .wps-talk-label {
+      display: block;
+      font-weight: 700;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: #986e53;
+      margin-bottom: 8px;
+    }
+
+    .wps-talk-title {
+      color: #243f53;
+      font-weight: 600;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .wps-plain-notice {
+      color: #546875;
+      margin: 0;
+    }
+
+    .wps-timeline {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid #cdd8d6;
+    }
+
+    .wps-timeline li {
+      display: grid;
+      grid-template-columns: minmax(150px, 27%) 1fr;
+      gap: 20px;
+      padding: 17px 8px;
+      border-bottom: 1px solid #cdd8d6;
+    }
+
+    .wps-timeline time {
+      color: #996e51;
+      font-weight: 700;
+    }
+
+    .wps-timeline span {
+      color: #253f51;
+    }
+
+    .wps-small-note {
+      font-size: 13px;
+      color: #657783;
+      margin: 0 0 22px;
+    }
+
+    .wps-committee-card,
+    .wps-registration-item {
+      padding: 26px 30px;
+    }
+
+    .wps-committee-card h3,
+    .wps-registration-item h3 {
+      font-size: 21px;
+      line-height: 1.28;
+      margin: 0 0 11px;
+    }
+
+    .wps-committee-card p,
+    .wps-registration-item p {
+      margin: 0;
+      color: #5a6b75;
+    }
+
+    .wps-map {
+      display: block;
+      width: 100%;
+      height: 370px;
+      border: 0;
+      background: #d6dfdf;
+      margin: 25px 0 35px;
+    }
+
+    .wps-venue-address {
+      font-weight: 650;
+      color: #223d50;
+      margin: 19px 0 0;
+    }
+
+    .wps-bus-section {
+      padding-top: 8px;
+    }
+
+    .wps-bus-section h3,
+    .wps-travel-subtitle {
+      font-size: clamp(1.45rem, 2.35vw, 2.1rem);
+      margin: 0 0 20px;
+      color: #203c50;
+    }
+
+    .wps-bus-grid,
+    .wps-accommodation-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .wps-bus-card,
+    .wps-hotel-card {
+      padding: 24px 27px;
+    }
+
+    .wps-bus-card h4,
+    .wps-hotel-card h4 {
+      font-size: 18px;
+      line-height: 1.3;
+      margin: 0 0 16px;
+      color: #203c50;
+    }
+
+    .wps-bus-card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .wps-bus-card li {
+      margin-bottom: 15px;
+      color: #394f5d;
+    }
+
+    .wps-bus-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .wps-bus-card li p {
+      margin: 3px 0 0;
+      font-size: 14px;
+      color: #5e6e76;
+    }
+
+    .wps-reg-notice {
+      margin-bottom: 24px;
+    }
+
+    .wps-reg-status {
+      display: inline-block;
+      color: #6b4c36;
+      background: #f1e5d9;
+      border-radius: 3px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    .wps-travel-section {
+      margin-top: 55px;
+    }
+
+    .wps-travel-section:first-of-type {
+      margin-top: 0;
+    }
+
+    .wps-accommodation-intro {
+      max-width: 980px;
+      margin-bottom: 25px;
+      color: #4e606d;
+    }
+
+    .wps-hotel-card p,
+    .wps-hotel-card address {
+      margin: 6px 0;
+      font-size: 14px;
+      font-style: normal;
+      line-height: 1.6;
+      color: #536875;
+    }
+
+    .wps-hotel-card a {
+      color: #294a61;
+      overflow-wrap: anywhere;
+    }
+
+    .wps-hotel-card a:hover {
+      text-decoration: underline;
+    }
+
+    .wps-food-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .wps-food-item {
+      padding: 19px 22px;
+    }
+
+    .wps-food-item h4 {
+      margin: 0 0 6px;
+      color: #244153;
+      font-size: 16px;
+    }
+
+    .wps-food-item p {
+      margin: 0;
+      color: #64737b;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 980px) {
+      .wps-speaker-grid,
+      .wps-food-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 700px) {
+      .wps-hero {
+        min-height: 560px;
+      }
+
+      .wps-hero-main {
+        padding: 62px 0 40px;
+      }
+
+      body.wps-body .wps-hero h1 {
+        font-size: clamp(2.7rem, 9vw, 4.3rem);
+      }
+
+      .wps-topic-grid,
+      .wps-speaker-grid,
+      .wps-committee-grid,
+      .wps-registration-grid,
+      .wps-bus-grid,
+      .wps-accommodation-grid,
+      .wps-food-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .wps-speaker-card {
+        grid-template-columns: minmax(100px, 35%) 1fr;
+      }
+
+      .wps-speaker-photo {
+        min-height: 225px;
+      }
+
+      .wps-speaker-photo img {
+        min-height: 225px;
+      }
+
+      .wps-timeline li {
+        grid-template-columns: 1fr;
+        gap: 5px;
+      }
+
+      .wps-map {
+        height: 290px;
+      }
+    }
+
+    @media (max-width: 410px) {
+      body.wps-body .wps-hero h1 {
+        font-size: 2.65rem;
+      }
+
+      .wps-speaker-card {
+        display: block;
+      }
+
+      .wps-speaker-photo {
+        min-height: 190px;
+      }
+    }
+    .wps-speaker-bio {
+      color: #394f5d;
+      font-size: 15px;
+      margin: 0;
+    }
+
+    .wps-committee-list {
+      list-style: none;
+      margin: 18px 0 0;
+      padding: 0;
+    }
+
+    .wps-committee-list li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+      padding: 10px 0;
+      border-bottom: 1px solid #e3e8e6;
+      color: #243f53;
+    }
+
+    .wps-committee-list li:last-child {
+      border-bottom: 0;
+    }
+
+    .wps-committee-list span {
+      font-size: 13px;
+      color: #65747d;
+    }
+
+    body.wps-body .wps-hero h1 {
+        width: 100%;
+        max-width: 1150px;
+        margin: 23px auto 30px;
+    }
+
+    .wps-title-banner {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+    .wps-hero-image {
+    display: none;
+    }
+  </style>
+</head>
+
+<body class="wps-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header-placeholder"></div>
+
+  <main id="main">
+    <!-- Header of the workshop page -->
+    <section class="wps-hero" id="home" aria-labelledby="wps-title">
+      <div class="wps-hero-image" aria-hidden="true"></div>
+      <div class="container wps-hero-content">
+        <div class="wps-hero-main">
+          <div class="wps-identity">
+            <span class="wps-index">05 / 2027</span>
+            <span class="wps-rule"></span>
+            <span>RIO DE JANEIRO · BRAZIL</span>
+          </div>
+
+          <h1 id="wps-title">
+          <img src="../assets/images/wps/banner-EN.jpg"
+               alt="Workshop on Planetary Systems"
+               class="wps-title-banner">
+          </h1>
+
+        </div>
+
+        <div class="wps-hero-bottom">
+          <div>
+            <span class="wps-bottom-label">DATES</span>
+            <strong>24–28 May 2027</strong>
+          </div>
+          <div>
+            <span class="wps-bottom-label">VENUE</span>
+            <strong>Observatório Nacional</strong>
+          </div>
+          <div>
+            <span class="wps-bottom-label">CITY</span>
+            <strong>Rio de Janeiro, Brazil</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation inside the workshop page -->
+    <nav class="wps-section-nav" aria-label="Workshop sections">
+      <div class="container wps-section-nav-inner">
+        <span class="wps-section-nav-title">WPS <b>2027</b></span>
+        <div class="wps-anchor-links">
+          <a href="#about">About</a>
+          <a href="#speakers">Speakers</a>
+          <a href="#program">Program</a>
+          <a href="#important-dates">Important Dates</a>
+          <a href="#committee">Committees</a>
+          <a href="#venue">Venue</a>
+          <a href="#registration">Registration</a>
+          <a href="#travel">Accommodation &amp; Food</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about" class="wps-section wps-about">
+      <div class="container">
+        <h2>About the Workshop</h2>
+
+        <div class="wps-introduction">
+          <p>
+            The <strong>Workshop on Planetary Systems (WPS 2027)</strong> will take place
+            from <strong>May 24 to 28, 2027</strong> at the Observatório Nacional in
+            Rio de Janeiro, Brazil. The workshop will include invited talks and contributed presentations.
+            Contributions are welcome on the following topics, with scientific sessions
+            organized according to the submissions received.
+          </p>
+        </div>
+
+        <div class="wps-topic-grid" aria-label="Scientific topics">
+          <div>Exoplanetary Systems and Astrobiology</div>
+          <div>Asteroids and Binary Systems</div>
+          <div>Rings and Satellites</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVITED SPEAKERS -->
+    <section id="speakers" class="wps-section wps-speakers">
+      <div class="container">
+        <h2>Invited Speakers</h2>
+
+        <div class="wps-speaker-grid">
+          <article class="wps-speaker-card">
+            <div class="wps-speaker-photo">
+              <img src="../assets/images/wps/paolo-tanga.jpg" alt="Paolo Tanga" loading="lazy">
+            </div>
+            <div class="wps-speaker-info">
+              <h3>Paolo Tanga</h3>
+              <p class="wps-affiliation">Observatoire de la Côte d’Azur (OCA), France</p>
+              <p class="wps-speaker-bio">Planetary scientist and leader of Gaia’s Solar System data processing.</p>
+            </div>
+          </article>
+
+          <article class="wps-speaker-card">
+            <div class="wps-speaker-photo">
+              <img src="../assets/images/wps/plicida-arcoverde.jpg" alt="Plícida Arcoverde" loading="lazy">
+            </div>
+            <div class="wps-speaker-info">
+              <h3>Plícida Arcoverde</h3>
+              <p class="wps-affiliation">Observatório do Valongo (OV/UFRJ), Brazil</p>
+              <p class="wps-speaker-bio">Planetary scientist specializing in the physical characterization of asteroids.</p>
+            </div>
+          </article>
+<!--
+          <article class="wps-speaker-card">
+            <div class="wps-speaker-photo">
+              <img src="../assets/images/wps/danilo-albergaria.jpg" alt="Danilo Albergaria" loading="lazy">
+            </div>
+            <div class="wps-speaker-info">
+              <h3>Danilo Albergaria</h3>
+              <p class="wps-affiliation">FAPESP, Brazil</p>
+              <p class="wps-speaker-bio">Science journalist and historian of planetary system formation theories.</p>
+            </div>
+          </article>
+-->
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAM -->
+    <section id="program" class="wps-section wps-program">
+      <div class="container">
+        <h2>Program</h2>
+        <p class="wps-plain-notice">
+          The detailed program for May 24–28, 2027 will be published after the
+          selection of contributed presentations.
+        </p>
+      </div>
+    </section>
+
+    <!-- IMPORTANT DATES: proposed months; replace when confirmed -->
+    <section id="important-dates" class="wps-section wps-about">
+      <div class="container">
+        <h2>Important Dates</h2>
+        <p class="wps-small-note">
+          Preliminary timetable. Dates are subject to confirmation.
+        </p>
+
+        <ol class="wps-timeline">
+          <li>
+            <time datetime="2026-12">7 December 2026</time>
+            <span>Abstract submission opens; registration with presentation opens.</span>
+          </li>
+          <li>
+            <time datetime="2026-12">7 December 2026</time>
+            <span>Registration without presentation opens.</span>
+          </li>
+          <li>
+            <time datetime="2027-02">19 March 2027</time>
+            <span>Deadline for abstract submission and registration with presentation.</span>
+          </li>
+          <li>
+            <time datetime="2027-03">5 April 2027</time>
+            <span>Divulgação do cronograma Notification of accepted presentations.</span>
+          </li>
+          <li>
+            <time datetime="2027-05">7 May 2027</time>
+            <span> Sejeito a locação Deadline for registration without presentation.</span>
+          </li>
+          <li>
+            <time datetime="2027-05-24">24–28 May 2027</time>
+            <span>Workshop on Planetary Systems.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ORGANIZING COMMITTEES -->
+    <section id="committee" class="wps-section wps-committee">
+      <div class="container">
+        <h2>Organizing Committees</h2>
+
+        <div class="wps-committee-grid">
+          <div class="wps-committee-card">
+            <h3>Local Organizing Committee (LOC)</h3>
+            <ul class="wps-committee-list">
+              <li><strong>Gustavo Madeira</strong><span>ON</span></li>
+              <li><strong>Leandro Esteves</strong><span>FEG/UNESP</span></li>
+              <li><strong>Plícida Arcoverde</strong><span>OV/UFRJ</span></li>
+              <li><strong>Weslley Pereira</strong><span>ON</span></li>
+            </ul>
+          </div>
+
+          <div class="wps-committee-card">
+            <h3>Scientific Organizing Committee (SOC)</h3>
+            <ul class="wps-committee-list">
+              <li><strong>Ana Luiza Guimarães</strong><span>FEG/UNESP</span></li>
+              <li><strong>Bruno Morgado</strong><span>OV/UFRJ</span></li>
+              <li><strong>Gustavo Madeira</strong><span>ON</span></li>
+              <li><strong>Luana Liberato</strong><span>OCA</span></li>
+              <li><strong>Tiago Pinheiro</strong><span>ON</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENUE: same venue information and bus routes supplied by the user -->
+    <section id="venue" class="wps-section wps-venue">
+      <div class="container">
+        <h2>Venue</h2>
+
+        <p>
+          The <strong>Observatório Nacional</strong> is located in the neighborhood of
+          São Cristóvão, Rio de Janeiro - RJ, close to the Centro de Tradições
+          Nordestinas, also known as Feira de São Cristóvão. The Observatório
+          Nacional campus is approximately 30 minutes from the Galeão and Santos
+          Dumont airports and 60 minutes from the Copacabana and Ipanema beaches.
+        </p>
+
+        <p class="wps-venue-address">
+          Rua General José Cristino, 77 - São Cristóvão, Rio de Janeiro - RJ,
+          20921-400, Brazil
+        </p>
+
+        <iframe
+          class="wps-map"
+          title="Observatório Nacional on Google Maps"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2598.9497046597635!2d-43.22458982192432!3d-22.896031952081305!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997ee8d5ed1437%3A0xc2ab4e607dac15!2sObservat%C3%B3rio%20Nacional!5e0!3m2!1spt-BR!2sbr!4v1778005483233!5m2!1spt-BR!2sbr"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+
+        <div class="wps-bus-section">
+          <h3>Getting here by bus</h3>
+
+          <div class="wps-bus-grid">
+            <article class="wps-bus-card">
+              <h4>From Novo Rio Bus Station</h4>
+              <ul>
+                <li>
+                  <strong>Line 472 – Triagem / Leme</strong>
+                  <p>Get off on São Januário street.</p>
+                </li>
+                <li>
+                  <strong>Line 473 – São Januário / Lido</strong>
+                  <p>Get off on São Januário street.</p>
+                </li>
+                <li>
+                  <strong>Line 634 – Bananal / Saens Pena</strong>
+                  <p>Get off at Campo de São Cristóvão.</p>
+                </li>
+              </ul>
+            </article>
+
+            <article class="wps-bus-card">
+              <h4>From Copacabana</h4>
+              <ul>
+                <li>
+                  <strong>Line 473 – São Januário / Lido</strong>
+                  <p>Via Rebouças tunnel. Take at Tonelero street; get off on São Januário street.</p>
+                </li>
+              </ul>
+            </article>
+
+            <article class="wps-bus-card">
+              <h4>From Botafogo</h4>
+              <ul>
+                <li>
+                  <strong>Line 472 – Triagem / Leme</strong>
+                  <p>Via praia. Take at Botafogo beach; get off on São Januário street.</p>
+                </li>
+              </ul>
+            </article>
+
+            <article class="wps-bus-card">
+              <h4>From Flamengo</h4>
+              <ul>
+                <li>
+                  <strong>Line 472 – Triagem / Leme</strong>
+                  <p>Via praia. Take at Flamengo beach; get off on São Januário street.</p>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRATION -->
+    <section id="registration" class="wps-section wps-registration">
+      <div class="container">
+        <h2>Registration</h2>
+        <p class="wps-reg-notice">
+          <span class="wps-reg-status">Not yet open</span>
+        </p>
+
+  <!--      <div class="wps-registration-grid">
+          <article class="wps-registration-item">
+            <h3>Registration with Presentation</h3>
+            <p>Abstract submission and registration details will be published here.</p>
+          </article>
+
+          <article class="wps-registration-item">
+            <h3>Registration without Presentation</h3>
+            <p>Registration will remain open for a longer period than registration with presentation.</p>
+          </article>
+        </div>-->
+      </div>
+    </section>
+
+    <!-- ACCOMMODATION AND FOOD: content supplied by the user -->
+    <section id="travel" class="wps-section wps-travel">
+      <div class="container">
+        <h2>Accommodation &amp; Food</h2>
+
+        <div class="wps-travel-section">
+          <h3 class="wps-travel-subtitle">Accommodation</h3>
+
+          <div class="wps-accommodation-intro">
+            <p>
+              There are no accommodation options close to the National Observatory.
+              The list below contains information about some hostels and hotels in
+              Rio de Janeiro that the Organizing Committee recommends. The majority
+              are located in the neighborhoods of Copacabana, Ipanema and Flamengo.
+              From there you can easily reach the National Observatory by bus.
+            </p>
+            <p>
+              Reservations at these hostels are at the expense of the participant
+              and we suggest that they be made at least 10 days in advance.
+            </p>
+          </div>
+
+          <div class="wps-accommodation-grid">
+            <article class="wps-hotel-card">
+              <h4>Bamboo Rio Hostel</h4>
+              <address>Rua Lacerda Coutinho, 45, Copacabana</address>
+              <p><a href="tel:+5521988921637">+55 (21) 98892-1637</a></p>
+              <p><a href="tel:+5521998135487">+55 (21) 99813-5487</a></p>
+              <p><a href="mailto:info.rio@bamboohostels.com.br">info.rio@bamboohostels.com.br</a></p>
+            </article>
+
+            <article class="wps-hotel-card">
+              <h4>Copacabana Mar Hotel</h4>
+              <address>Rua Min. Viveiros de Castro, 155, Copacabana</address>
+              <p><a href="tel:+552135017900">+55 (21) 3501-7900</a></p>
+              <p><a href="mailto:reservas@copacabanamar.com.br">reservas@copacabanamar.com.br</a></p>
+            </article>
+
+            <article class="wps-hotel-card">
+              <h4>El Misti Hostel Ipanema</h4>
+              <address>Rua Joana Angélica, 47, Ipanema</address>
+              <p><a href="tel:+5521990288435">+55 (21) 99028-8435</a></p>
+            </article>
+
+            <article class="wps-hotel-card">
+              <h4>Hotel Regina</h4>
+              <address>Rua Ferreira Viana, 29, Flamengo</address>
+              <p><a href="tel:+552132899999">+55 (21) 3289-9999</a></p>
+              <p><a href="tel:+5521999992045">+55 (21) 99999-2045</a></p>
+              <p><a href="mailto:hotelregina@hotelregina.com.br">hotelregina@hotelregina.com.br</a></p>
+            </article>
+
+            <article class="wps-hotel-card">
+              <h4>Mar Palace Hotel</h4>
+              <address>Av. Nossa Sra. de Copacabana, 552 - Copacabana</address>
+              <p><a href="tel:+552121321501">+55 (21) 2132-1501</a></p>
+            </article>
+          </div>
+        </div>
+
+        <div class="wps-travel-section">
+          <h3 class="wps-travel-subtitle">Food</h3>
+          <p>
+            There are several restaurants and snack bars around the National
+            Observatory that serve lunch and, in some cases, dinner. The map shows
+            their location.
+          </p>
+
+          <h4>Food by the Kilo</h4>
+          <div class="wps-food-grid">
+            <article class="wps-food-item">
+              <h4>Caroba Grill</h4>
+              <p>Rua General José Cristino, 3</p>
+            </article>
+
+            <article class="wps-food-item">
+              <h4>Clima de Boteco</h4>
+              <p>Campo de São Cristóvão, 162</p>
+            </article>
+
+            <article class="wps-food-item">
+              <h4>Casa do Rei</h4>
+              <p>Rua São Januário, 121</p>
+            </article>
+
+            <article class="wps-food-item">
+              <h4>Clima de Boteco</h4>
+              <p>Rua do Bonfim, 352</p>
+            </article>
+
+            <article class="wps-food-item">
+              <h4>Cristovão</h4>
+              <p>Rua General José Cristino, 36</p>
+            </article>
+
+            <article class="wps-food-item">
+              <h4>PicNic</h4>
+              <p>Campo de São Cristóvão, 254</p>
+            </article>
+          </div>
+
+          <iframe
+            class="wps-map"
+            title="Restaurants near Observatório Nacional on Google My Maps"
+            src="https://www.google.com/maps/d/embed?ehbc=2E312F&amp;mid=1vNyCia3rUpVHJ0ebw5v02X5PqCe69NQ&amp;noprof=1"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-placeholder"></div>
+</body>
+</html>

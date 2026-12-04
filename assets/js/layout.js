@@ -27,20 +27,29 @@
       throw new Error(`Could not load ${filename} (HTTP ${response.status})`);
     }
 
-    // Replace the placeholder with sibling elements, rather than nesting
-    // the header inside a div. This preserves CSS position: sticky.
-    target.insertAdjacentHTML('beforebegin', await response.text());
+    // Resolve relative paths to the site root, even on nested pages such as /wps/.
+    // This preserves one editable shared header/footer for the entire site.
+    const fragment = document.createElement('template');
+    fragment.innerHTML = await response.text();
+    fragment.content.querySelectorAll('[href], [src]').forEach((element) => {
+      for (const attribute of ['href', 'src']) {
+        const value = element.getAttribute(attribute);
+        if (!value || /^(?:#|[a-z][a-z0-9+.-]*:|\/\/|\/)/i.test(value)) continue;
+        element.setAttribute(attribute, localFile(value).pathname + localFile(value).search + localFile(value).hash);
+      }
+    });
+    target.before(fragment.content);
     target.remove();
   }
 
   function highlightCurrentPage() {
-    const file = window.location.pathname.split('/').pop() || 'index.html';
+    // / and /index.html are equivalent, as are /wps/ and /wps/index.html.
+    const normalized = (pathname) => pathname.replace(/\/index\.html$/, '/');
+    const currentPath = normalized(window.location.pathname);
 
     document.querySelectorAll('#primary-nav a').forEach((link) => {
-      const destination = new URL(link.getAttribute('href'), siteRoot);
-      const targetFile = destination.pathname.split('/').pop() || 'index.html';
-
-      if (targetFile === file) {
+      const destination = new URL(link.href, siteRoot);
+      if (normalized(destination.pathname) === currentPath) {
         link.setAttribute('aria-current', 'page');
       } else {
         link.removeAttribute('aria-current');
