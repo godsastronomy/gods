@@ -495,6 +495,74 @@
     .wps-hero-image {
     display: none;
     }
+    
+    /* REGISTRATION */
+
+    .wps-reg-status.wps-reg-open {
+      color: #285d46;
+      background: #e1eee5;
+    }
+
+    .wps-registration-grid .wps-registration-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .wps-registration-deadlines {
+      margin: 16px 0 24px;
+      padding-left: 19px;
+      color: #394f5d;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    body.wps-body a.wps-reg-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      max-width: 100%;
+      margin-top: auto;
+      padding: 13px 20px;
+      border: 1px solid #203c50;
+      border-radius: 4px;
+      background: #203c50;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 650;
+      line-height: 1.4;
+      text-align: center;
+      text-decoration: none;
+      transition: background .18s ease, color .18s ease;
+    }
+
+    body.wps-body a.wps-reg-button:hover {
+      background: #36566c;
+      color: #fff;
+    }
+
+    body.wps-body a.wps-reg-button-secondary {
+      background: #fff;
+      color: #203c50;
+    }
+
+    body.wps-body a.wps-reg-button-secondary:hover {
+      background: #e9edea;
+      color: #203c50;
+    }
+
+    body.wps-body a.wps-reg-button:focus-visible {
+      outline: 2px solid #b58a62;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 700px) {
+      body.wps-body a.wps-reg-button {
+        width: 100%;
+      }
+    }
+    
   </style>
 </head>
 
@@ -787,21 +855,56 @@
     <section id="registration" class="wps-section wps-registration">
       <div class="container">
         <h2>Registration</h2>
+
         <p class="wps-reg-notice">
-          <span class="wps-reg-status">Not yet open</span>
+          <span class="wps-reg-status wps-reg-open">Registration is open</span>
         </p>
 
-  <!--      <div class="wps-registration-grid">
+        <div class="wps-registration-grid">
+
           <article class="wps-registration-item">
-            <h3>Registration with Presentation</h3>
-            <p>Abstract submission and registration details will be published here.</p>
+            <h3>Registration Form</h3>
+
+            <p>
+              Participants wishing to attend the workshop, with or without
+              a presentation, should complete the registration form.
+            </p>
+
+            <ul class="wps-registration-deadlines">
+              <li>With presentation: <strong>19 March 2027</strong></li>
+              <li>Without presentation: <strong>7 May 2027</strong></li>
+            </ul>
+
+            <a class="wps-reg-button"
+               href="https://docs.google.com/forms/d/e/1FAIpQLSf_jHUZJMKYPvic6cup11XosgBGvpXfKbZF6VcNbIoOAO-AlQ/viewform?usp=publish-editor"
+               target="_blank"
+               rel="noopener noreferrer">
+              Open Registration Form &nbsp;↗
+            </a>
           </article>
 
           <article class="wps-registration-item">
-            <h3>Registration without Presentation</h3>
-            <p>Registration will remain open for a longer period than registration with presentation.</p>
+            <h3>Abstract Submission</h3>
+
+            <p>
+              Participants submitting a contribution should prepare their
+              abstract using the official LaTeX template and upload the
+              requested files through the registration form.
+            </p>
+
+            <ul class="wps-registration-deadlines">
+              <li>Submission deadline: <strong>19 March 2027</strong></li>
+            </ul>
+
+            <a class="wps-reg-button wps-reg-button-secondary"
+               href="https://drive.google.com/uc?export=download&amp;id=1Htmo-pBrRIAEvPd_ayf8JTuBq7eotjS2"
+               target="_blank"
+               rel="noopener noreferrer">
+              Download LaTeX Template (.tex) &nbsp;↓
+            </a>
           </article>
-        </div>-->
+
+        </div>
       </div>
     </section>
 
