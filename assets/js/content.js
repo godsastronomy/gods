@@ -120,7 +120,18 @@ window.GODS_CONTENT = {
         type: 'Oral presentation',
         url: 'https://www.even3.com.br/ix-reuniao-anual-da-sbastrobio-720334/',
         pdf: 'assets/talk/Apresentacao_SBA_compressed.pdf'
-    }
+    },
+    {
+        title: 'Numerical Modelling of Particle Impacts in Saturn’s G Ring Arc',
+        presenters: 'César Augusto T. Totô',
+        conference: 'XXIII Brazilian Colloquium on Orbital Dynamics',
+        location: 'Volta Redonda, Brazil',
+        year: 2026,
+        date: 'December 7, 2026',
+        type: 'Poster',
+        url: 'https://cbdo2026.github.io/cbdo/index.html',
+        pdf: 'assets/talk/CBDO_cesar.pdf'
+    },
 
     ]
   },
