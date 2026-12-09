@@ -111,7 +111,7 @@ window.GODS_CONTENT = {
         pdf: 'assets/talk/FOF_presentation.pdf'
     },
     {
-        title: 'On the formation of satellites in dense solid-particle disks',
+        title: 'As múltiplas origens das exoluas e o caso do Kepler-1625b-i',
         presenters: 'G. Madeira',
         conference: '9th Annual Meeting of the Brazilian Astrobiology Society',
         location: 'Itajubá, Brazil',
@@ -132,7 +132,39 @@ window.GODS_CONTENT = {
         url: 'https://cbdo2026.github.io/cbdo/index.html',
         pdf: 'assets/talk/CBDO_cesar.pdf'
     },
-
+    {
+        title: 'On the Formation of Massive Exomoons around Extrasolar Planets',
+        presenters: 'G. Madeira',
+        conference: 'XXIII Brazilian Colloquium on Orbital Dynamics',
+        location: 'Volta Redonda, Brazil',
+        year: 2026,
+        date: 'December 7, 2026',
+        type: 'Poster',
+        url: 'https://cbdo2026.github.io/cbdo/index.html',
+        pdf: 'assets/talk/CBDO_gustavo.pdf'
+    },
+    {
+        title: 'A General-Purpose Soft-Sphere Collision Module for REBOUND',
+        presenters: 'L. Esteves',
+        conference: 'XXIII Brazilian Colloquium on Orbital Dynamics',
+        location: 'Volta Redonda, Brazil',
+        year: 2026,
+        date: 'December 7, 2026',
+        type: 'Poster',
+        url: 'https://cbdo2026.github.io/cbdo/index.html',
+        pdf: 'assets/talk/CBDO_leandro.pdf'
+    },
+    {
+        title: 'Refining the physicochemical and dynamical properties of (50000) Quaoar rings',
+        presenters: 'V. De Luca',
+        conference: 'XXIII Brazilian Colloquium on Orbital Dynamics',
+        location: 'Volta Redonda, Brazil',
+        year: 2026,
+        date: 'December 7, 2026',
+        type: 'Poster',
+        url: 'https://cbdo2026.github.io/cbdo/index.html',
+        pdf: 'assets/talk/CBDO_vitor.pdf'
+    },
     ]
   },
 
